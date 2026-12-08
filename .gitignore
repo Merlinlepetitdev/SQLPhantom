@@ -1,0 +1,66 @@
+# ==============================
+# Build artifacts
+# ==============================
+
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.out
+
+# ==============================
+# Visual Studio / VS Code
+# ==============================
+
+.vs/
+.vscode/
+*.suo
+*.user
+
+# ==============================
+# Debug and logs
+# ==============================
+
+*.log
+logs/
+debug/
+crashdump/
+
+# ==============================
+# Temporary files
+# ==============================
+
+*.tmp
+*.bak
+*.swp
+*~
+
+# ==============================
+# Local databases and configuration
+# ==============================
+
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+config.local.*
+
+# ==============================
+# Project analysis cache
+# ==============================
+
+.graph-it/cache/
+
+# ==============================
+# OS files
+# ==============================
+
+Thumbs.db
+.DS_Store
+desktop.ini
